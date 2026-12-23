@@ -18,6 +18,7 @@ I build AI-powered systems and backend services — machine learning, GenAI/RAG,
 
 - **[ModelGuard-AI](https://github.com/anmolghost6789/ModelGuard-AI)** — Label-free prediction of tabular ML model failure risk from multi-signal telemetry. Python, scikit-learn, XGBoost, Streamlit. AUROC 0.8256 / 0.6983 / 0.6319 across benchmarks, 25 unit tests.
 - **[MYSMARTFARMER](https://github.com/anmolghost6789/MYSMARTFARMER)** — Farmer marketplace web application connecting farmers and buyers for agricultural produce.
+- **[AI-Ghost-Surveillance-System](https://github.com/anmolghost6789/AI-Ghost-Surveillance-System)** — Real-time video surveillance and crowd management system using Python, OpenCV, and YOLOv8, with a Flask analytics dashboard.
 - **[VEIL](https://github.com/anmolghost6789/VEIL)** — Privacy-first, ephemeral real-time communication platform with chat, whiteboard, and WebRTC audio/video calling. TypeScript, Socket.IO.
 - **[Smart-Organizer](https://github.com/anmolghost6789/Smart-Organizer)** — Local-first file organizer with duplicate detection, SHA-256 verification, and undo support.
 
