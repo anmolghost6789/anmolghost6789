@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Anmol Gupta
 
-<!--
-**anmolghost6789/anmolghost6789** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech CSE (2027) @ Galgotias University, Greater Noida | Engineer Intern @ Rhevix**
 
-Here are some ideas to get you started:
+I build AI-powered systems and backend services — machine learning, GenAI/RAG, workflow automation, model integration, debugging, and performance optimization. Based in Delhi NCR, India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Open to SDE / AI intern and fresher roles in Delhi NCR** — can join immediately, available for up to a 6-month internship, college NOC available.
+
+## Skills
+
+- **Languages:** Python, C++, Java, JavaScript, SQL
+- **AI/ML:** Machine Learning, Deep Learning, GenAI/RAG, LangChain, LangGraph, scikit-learn, XGBoost, OpenCV, YOLO
+- **Backend & Web:** React, Node.js, Express.js, REST APIs
+- **Data & Tools:** MongoDB, MySQL, Power BI, Git
+- **Core:** DSA, OOP
+
+## Featured Projects
+
+- **[ModelGuard-AI](https://github.com/anmolghost6789/ModelGuard-AI)** — Label-free prediction of tabular ML model failure risk from multi-signal telemetry. Python, scikit-learn, XGBoost, Streamlit. AUROC 0.8256 / 0.6983 / 0.6319 across benchmarks, 25 unit tests.
+- **[MYSMARTFARMER](https://github.com/anmolghost6789/MYSMARTFARMER)** — Farmer marketplace web application connecting farmers and buyers for agricultural produce.
+- **[VEIL](https://github.com/anmolghost6789/VEIL)** — Privacy-first, ephemeral real-time communication platform with chat, whiteboard, and WebRTC audio/video calling. TypeScript, Socket.IO.
+- **[Smart-Organizer](https://github.com/anmolghost6789/Smart-Organizer)** — Local-first file organizer with duplicate detection, SHA-256 verification, and undo support.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/anmol-gupta-511781236/
